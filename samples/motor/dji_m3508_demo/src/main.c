@@ -34,7 +34,7 @@ static uint32_t state_start_time = 0;
 /**
  * @brief 电机状态监控线程
  */
-void motor_monitor_thread(void *arg1, void *arg2, void *arg3)
+void motor_monitor_threawest rtt --helpd(void *arg1, void *arg2, void *arg3)
 {
 	ARG_UNUSED(arg1);
 	ARG_UNUSED(arg2);
